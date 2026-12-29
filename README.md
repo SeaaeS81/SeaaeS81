@@ -1,6 +1,6 @@
 # Yevhen Samoilenko
 
-**Full-stack web development · SPS-Programmierung · Nürnberg, Germany**
+**Full-stack web development · SPS-Programmierung **
 
 ## Web development
 
