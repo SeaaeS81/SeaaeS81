@@ -1,5 +1,5 @@
 - [SPS-Motorsteuerung mit Selbsthaltung](https://github.com/SeaaeS81/SPS-Motorsteuerung-Selbsthaltung)
 - [SPS-Sortieranlage für Metall und Kunststoff](https://github.com/SeaaeS81/SPS-Sortieranlage-Metall-Kunststoff)
 - [Lead Tracker – Mini CRM](https://github.com/SeaaeS81/lead-tracker-mini-crm)
-- [Billions Attestation – React Frontend](https://github.com/SeaaeS81/billions-attestation-frontend)
+- [Attestation Management UI – React/TypeScript](https://github.com/SeaaeS81/attestation-management-ui)
 - [SecurePass – Password Strength Checker](https://github.com/SeaaeS81/securepass-password-strength-checker)
