@@ -1,16 +1,8 @@
 # Yevhen Samoilenko
 
-**Full-stack web development · SPS-Programmierung **
+**Industrial automation · Siemens S7-1500 · Node.js and React**
 
-## Web development
-
-I build React interfaces and Node.js APIs. I’m open to part-time and freelance work on existing web applications, especially forms, dashboards and API integrations.
-
-| Project | What to explore |
-| --- | --- |
-| [Lead Tracker](https://github.com/SeaaeS81/lead-tracker) | A Next.js mini CRM with lead search, filters and comments. The NestJS REST API uses MongoDB. Includes Swagger and Docker Compose. |
-| [Billions Attestation](https://github.com/SeaaeS81/-Billions-Attestation-2025) | TypeScript frontend with several iterations of an attestation page. |
-| [SecurePass Lab](https://github.com/SeaaeS81/SecurePass-Lab) | A JavaScript password strength indicator with German, English and Ukrainian interfaces. |
+I studied automation technology and build web applications. I test PLC logic in simulation and develop REST APIs and user interfaces. I’m looking for remote, part-time or freelance work on industrial monitoring dashboards, equipment data exchange and IT/OT integration.
 
 ## Automatisierungstechnik und SPS
 
@@ -21,3 +13,13 @@ Ich habe Automatisierungstechnik studiert und vertiefe meine SPS-Kenntnisse im S
 - In Arbeit: IEC-Zähler.
 
 *Die Trial-Versionen von TIA Portal und PLCSIM stammen vom Siemens Industry Online Support. Screenshots und Dokumentation der Übungen habe ich selbst erstellt.*
+
+## Web development
+
+I build and test React interfaces and Node.js APIs. Lead Tracker shows how I connect a searchable dashboard to a database through a REST API.
+
+| Project | What to explore |
+| --- | --- |
+| [Lead Tracker](https://github.com/SeaaeS81/lead-tracker) | A Next.js mini CRM with lead search, filters and comments. The NestJS REST API uses MongoDB. Includes Swagger and Docker Compose. |
+| [Billions Attestation](https://github.com/SeaaeS81/-Billions-Attestation-2025) | TypeScript frontend with several iterations of an attestation page. |
+| [SecurePass Lab](https://github.com/SeaaeS81/SecurePass-Lab) | A JavaScript password strength indicator with German, English and Ukrainian interfaces. |
